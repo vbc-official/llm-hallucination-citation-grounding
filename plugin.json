@@ -1,0 +1,17 @@
+{
+  "name": "llm-hallucination-citation-grounding",
+  "displayName": "Grounding LLM Responses in Retrieved Evidence to Cut Hallucinations (Neo câu trả lời LLM vào bằng chứng truy xuất để giảm ảo giác)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-hallucination-citation-grounding",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Grounding LLM Responses in Retrieved Evidence to Cut Hallucinations | Neo câu trả lời LLM vào bằng chứng truy xuất để giảm ảo giác - Giảm ảo giác thông tin trong đầu ra LLM bằng kỹ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-hallucination-citation-grounding (Neo câu trả lời LLM vào bằng chứng truy xuất để giảm ảo giác) to my current task",
+    "Validate inputs and checklist for llm-hallucination-citation-grounding"
+  ]
+}
